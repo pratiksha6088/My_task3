@@ -1,0 +1,77 @@
+
+.container{
+     background-color: orange;
+    border: 3px solid black;
+    padding: 15px;
+
+}
+
+/* step3 */
+body > *{
+    background-color: orange;
+    border: 3px solid black;
+    padding: 15px;
+
+}
+
+/* step5 */
+.head{
+    color: darkblue;
+
+}
+
+/* step6 */
+#bglime{
+    background-color: limegreen;
+    color: darkblue;
+}
+
+/* step7 */
+.red-color{
+    color: red;
+}
+
+
+/* step8 */
+p{
+    color: white;
+}
+
+/* step9 */
+#para{
+    color: green;
+}
+
+/* step10 */
+p span {
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* step11 */
+a{
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+ul li:first-child a{
+   background-color: yellow;
+}
+
+ul li:last-child a{
+    background-color:blue;
+}
+ol li{
+    color: brown;
+}
+ol li:nth-child(2){
+    color: blue;
+}
+ol li:nth-child(3){
+    color: red;
+}
+
+
+
